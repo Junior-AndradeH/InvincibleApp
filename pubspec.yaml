@@ -79,7 +79,6 @@ flutter:
     - assets/fonts/
     - assets/images/
 
-  #   - family: Bangers
   fonts:
     - family: Bangers
       fonts:
